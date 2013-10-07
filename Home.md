@@ -49,6 +49,11 @@ By default a window will get launched in Nuke. If you want to make a panel inste
 ### Using the "darkorange" stylesheet
 When running the script, it inherits the window style of Maya, Nuke or the platform’s window manager. If you wish to have your UI look more like Nuke when being run standalone, you can change the variable ```darkorange``` to ```True``` in the ```runStandalone()``` function. This will then use the ”darkorange” stylesheet, created by [Yasin Uludag](http://tech-artists.org/forum/showthread.php?2359-Release-Qt-dark-orange-stylesheet).
 
+### Get rid of HelloWorld
+Perform a "search and replace" for ```Hello World``` (the title of the window), ```helloWorld``` (the object name) and ```HelloWorld``` (the main class) and change those into something relevant. Rename the boilerplate.pyw file too.
+
+
+
 
 ## Further reading
 
