@@ -21,6 +21,11 @@ sys.append.path("/path/to/pyVFX-boilerplate/")
 import boilerplate
 boilerplate.runMaya()
 ```
+#### Maya on Mac OS X
+Please note that on Mac OS X, you may have to create a .py symlink to the .pyw file since it seems Maya does not want to import .pyw files on OS X. This can be done with the following command:
+```
+ln boilerplate.pyw boilerplate.py
+```
 
 ### Nuke
 In Nuke, execute:
