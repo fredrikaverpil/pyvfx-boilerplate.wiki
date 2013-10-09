@@ -49,7 +49,7 @@ Just double click the .pyw file or run the command ```python boilerplate.pyw```
 By default a window will get launched in Maya. If you want to dock the window, go into the ```runMaya()``` function and set the ```dockedWindow``` variable to ```True```. You may want to look into the ```dockControl``` command and modify it to set a minimum width among other things.
 
 ### Nuke: Free floating window or panel?
-By default a window will get launched in Nuke. If you want to make a panel instead, go into the ```runNuke()``` function and set the ```dockedWindow``` variable to ```True```.
+By default a window will get launched in Nuke. If you want to make a panel instead, go into the ```runNuke()``` function and set the ```launchAsPanel``` variable to ```True```.
 
 ### Using the "darkorange" stylesheet
 When running the script, it inherits the window style of Maya, Nuke or the platform’s window manager. If you wish to have your UI look more like Nuke when being run standalone, you can change the variable ```darkorange``` to ```True``` in the ```runStandalone()``` function. This will then use the ”darkorange” stylesheet, created by [Yasin Uludag](http://tech-artists.org/forum/showthread.php?2359-Release-Qt-dark-orange-stylesheet).
