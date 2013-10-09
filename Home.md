@@ -1,7 +1,7 @@
 Welcome to the pyVFX-boilerplate wiki!
 
 ## Requirements
-The app requires either PySide or PyQt and was designed with Python 2.6 and PySide for Python 2.6.
+The app requires either PySide or PyQt and was designed with Python 2.6 and PySide 1.1.1 for Python 2.6.
 
 ## Running the app
 
