@@ -12,6 +12,10 @@ Search for the row that looks like this and edit the variable to say either "PyS
 QtType = "PySide"	# Edit this to switch between PySide and PyQt
 ```
 
+Please note that on Mac OS X and Linux, .pyw files will not launch as PythonW was made for Windows (preventing the commandline window to appear). You can either rename the .pyw file to .py – or createa a .py symlink to the .pyw:
+```
+ln boilerplate.pyw boilerplate.py
+```
 
 ### Maya
 In Maya, execute:
@@ -20,11 +24,6 @@ import sys
 sys.append.path("/path/to/pyVFX-boilerplate/")
 import boilerplate
 boilerplate.runMaya()
-```
-#### Maya on Mac OS X
-Please note that on Mac OS X, .pyw files will not launch as PythonW was made for Windows (preventing the commandline window to appear). You can either rename the .pyw file to .py – or createa a .py symlink to the .pyw:
-```
-ln boilerplate.pyw boilerplate.py
 ```
 
 ### Nuke
@@ -40,7 +39,7 @@ boilerplate.runNuke()
 
 
 ### Standalone
-Just double click the .pyw file or run the command ```python boilerplate.pyw```
+Just double click the .pyw file (Windows only) or run the command ```python boilerplate.pyw```
 
 
 ## Customization
