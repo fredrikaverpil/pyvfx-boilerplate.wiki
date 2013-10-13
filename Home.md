@@ -12,7 +12,7 @@ Search for the row that looks like this and edit the variable to say either "PyS
 QtType = "PySide"	# Edit this to switch between PySide and PyQt
 ```
 
-Please note that on Mac OS X and Linux, .pyw files will not launch as PythonW was made for Windows (preventing the commandline window to appear). You can either rename the .pyw file to .py – or createa a .py symlink to the .pyw:
+Please note that on Mac OS X and Linux, .pyw files will not launch inside Maya or Nuke as pythonw.exe was made for Windows (preventing the commandline window to appear). You can simply either rename the .pyw file to .py – or createa a .py symlink to the .pyw:
 ```
 ln boilerplate.pyw boilerplate.py
 ```
