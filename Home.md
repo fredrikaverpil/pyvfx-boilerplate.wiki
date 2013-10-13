@@ -22,7 +22,7 @@ import boilerplate
 boilerplate.runMaya()
 ```
 #### Maya on Mac OS X
-Please note that on Mac OS X, you may have to create a .py symlink to the .pyw file since it seems Maya does not want to import .pyw files on OS X. This can be done with the following command:
+Please note that on Mac OS X, .pyw files will not launch as PythonW was made for Windows (preventing the commandline window to appear). You can either rename the .pyw file to .py – or createa a .py symlink to the .pyw:
 ```
 ln boilerplate.pyw boilerplate.py
 ```
