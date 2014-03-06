@@ -21,7 +21,7 @@ ln boilerplate.pyw boilerplate.py
 In Maya, execute:
 ```
 import sys
-sys.append.path("/path/to/pyVFX-boilerplate/")
+sys.path.append("/path/to/pyVFX-boilerplate/")
 import boilerplate
 boilerplate.runMaya()
 ```
@@ -30,8 +30,8 @@ boilerplate.runMaya()
 In Nuke, execute:
 ```
 import sys
-sys.append.path("/path/to/site-packages") # Path to the pysideuic module. This can also be set under the "PySide or PyQt" section of the script.
-sys.append.path("/path/to/pyVFX-boilerplate/")
+sys.path.append("/path/to/site-packages") # Path to the pysideuic module. This can also be set under the "PySide or PyQt" section of the script.
+sys.path.append("/path/to/pyVFX-boilerplate/")
 import boilerplate
 boilerplate.runNuke()
 ```
