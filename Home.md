@@ -12,10 +12,7 @@ Search for the row that looks like this and edit the variable to say either "PyS
 QtType = "PySide"	# Edit this to switch between PySide and PyQt
 ```
 
-Please note that on Mac OS X and Linux, .pyw files will not launch inside Maya or Nuke as pythonw.exe was made for Windows (preventing the commandline window to appear). You can simply either rename the .pyw file to .py – or create a .py symlink to the .pyw:
-```
-ln boilerplate.pyw boilerplate.py
-```
+
 
 ### Maya
 In Maya, execute:
@@ -39,7 +36,7 @@ boilerplate.runNuke()
 
 
 ### Standalone
-Just double click the .pyw file (Windows only) or run the command ```python boilerplate.pyw```
+Run the command `python boilerplate.py`
 
 
 ## Customization
@@ -57,7 +54,7 @@ When running the script, it inherits the window style of Maya, Nuke or the platf
 Just replace the path of the ```uiFile``` variable.
 
 ### Get rid of HelloWorld
-Perform a "search and replace" for ```Hello World``` (the title of the window), ```helloWorld``` (the object name) and ```HelloWorld``` (the main class) and change those into something relevant. Rename the ```boilerplate.pyw``` file too.
+Perform a "search and replace" for ```Hello World``` (the title of the window), ```helloWorld``` (the object name) and ```HelloWorld``` (the main class) and change those into something relevant. Rename the ```boilerplate.py``` file too.
 
 
 
