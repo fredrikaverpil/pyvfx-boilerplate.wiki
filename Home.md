@@ -7,9 +7,9 @@ The app requires either PySide or PyQt and was designed with Python 2.6 and PySi
 
 First off, you need to decide whether to run the app using PySide or PyQt. It really doesn't matter as the app is developed to support them both. Depending on your pipeline/environment, you may choose one over the other. If you choose PySide with Nuke, you also need to make sure you can load the pysideuic module since pysideuic is not shipped with Nuke.
 
-Search for the row that looks like this and edit the variable to say either "PySide" or "PyQt":
+Search for the row that looks like this and edit the variable to say either "Auto", "PySide" or "PyQt":
 ```
-QtType = "PySide"	# Edit this to switch between PySide and PyQt
+QT_BINDINGS = "Auto"	# Edit this to switch between PySide and PyQt
 ```
 
 
@@ -20,7 +20,7 @@ In Maya, execute:
 import sys
 sys.path.append("/path/to/pyVFX-boilerplate/")
 import boilerplate
-boilerplate.runMaya()
+boilerplate.run_maya()
 ```
 
 ### Nuke
@@ -30,7 +30,7 @@ import sys
 sys.path.append("/path/to/site-packages") # Path to the pysideuic module. This can also be set under the "PySide or PyQt" section of the script.
 sys.path.append("/path/to/pyVFX-boilerplate/")
 import boilerplate
-boilerplate.runNuke()
+boilerplate.run_nuke()
 ```
 
 
@@ -42,16 +42,16 @@ Run the command `python boilerplate.py`
 ## Customization
 
 ### Maya: Free floating window or docked window?
-By default a window will get launched in Maya. If you want to dock the window, set the ```dockedWindow``` variable to ```True```. You may want to look into the ```dockControl``` command in the ```runMaya()``` function and modify it to set a minimum width among other things.
+By default a window will get launched in Maya. If you want to dock the window, set the ```MAYA_LAUNCH_AS_DOCKED_WINDOW``` variable to ```True```. You may want to look into the ```dockControl``` command in the ```run_maya()``` function and modify it to set a minimum width among other things.
 
 ### Nuke: Free floating window or panel?
-By default a window will get launched in Nuke. If you want to make a panel instead, set the ```launchAsPanel``` variable to ```True```.
+By default a window will get launched in Nuke. If you want to make a panel instead, set the ```NUKE_LAUNCH_AS_PANEL``` variable to ```True```.
 
-### Using the "darkorange" stylesheet
-When running the script, it inherits the window style of Maya, Nuke or the platform’s window manager. If you wish to have your UI look more like Nuke when being run standalone, you can change the variable ```darkorange``` to ```True```. This will then use the ”darkorange” stylesheet, created by [Yasin Uludag](http://tech-artists.org/forum/showthread.php?2359-Release-Qt-dark-orange-stylesheet).
+### Using the Maya 2015 QPalette in Standalone mode
+Set ```MAYA_PALETTE``` to ```True``` if you wish to use this palette in Standalone mode. A utility will soon be posted to the repository in case you wish to grab the QPalette from a newer version of Maya or from another application which uses the QPalette.
 
 ### Using your own .ui file
-Just replace the path of the ```uiFile``` variable.
+Just replace the path of the ```UI_FILE``` variable.
 
 ### Get rid of HelloWorld
 Perform a "search and replace" for ```Hello World``` (the title of the window), ```helloWorld``` (the object name) and ```HelloWorld``` (the main class) and change those into something relevant. Rename the ```boilerplate.py``` file too.
