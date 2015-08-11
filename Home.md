@@ -48,7 +48,7 @@ By default a window will get launched in Maya. If you want to dock the window, s
 By default a window will get launched in Nuke. If you want to make a panel instead, set the ```NUKE_LAUNCH_AS_PANEL``` variable to ```True```.
 
 ### Using the Maya 2015 QPalette in Standalone mode
-Set ```MAYA_PALETTE``` to ```True``` if you wish to use this palette in Standalone mode. A utility will soon be posted to the repository in case you wish to grab the QPalette from a newer version of Maya or from another application which uses the QPalette.
+Set ```MAYA_PALETTE``` to ```True``` if you wish to use this palette in Standalone mode. A utility exists [here|https://github.com/fredrikaverpil/pyVFX-boilerplate/blob/master/utils/get_set_palette_data.py] in case you wish to grab the QPalette from a newer version of Maya or from another application which uses the QPalette.
 
 ### Using your own .ui file
 Just replace the path of the ```UI_FILE``` variable.
