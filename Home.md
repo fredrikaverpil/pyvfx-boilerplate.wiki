@@ -5,7 +5,7 @@ The app requires either PySide or PyQt and was designed with Python 2.6 and PySi
 
 ## Running the app
 
-First off, you need to decide whether to run the app using PySide or PyQt. It really doesn't matter as the boilerplate is developed to support them both. Depending on your pipeline/environment, you may choose one over the other. If you choose PySide with Nuke, you also need to make sure you can load the pysideuic module since pysideuic is not shipped with Nuke.
+First off, you need to decide whether to run the app using PySide or PyQt. It really doesn't matter as the boilerplate is developed to support them both. Depending on your pipeline/environment, you may choose one over the other. If you choose PySide with Nuke, you also need to make sure you can load the `pysideuic` module since it is not shipped with Nuke.
 
 Search for the row that looks like this and edit the variable to say either "Auto", "PySide" or "PyQt":
 ```
