@@ -9,7 +9,7 @@ First off, you need to decide whether to run the app using PySide or PyQt. It re
 
 Search for the row that looks like this and edit the variable to say either "Auto", "PySide" or "PyQt":
 ```
-QT_BINDINGS = 'Auto'	# Edit this to switch between PySide and PyQt
+QT_BINDINGS = 'Auto'
 ```
 
 
