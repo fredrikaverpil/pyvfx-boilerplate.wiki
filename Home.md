@@ -12,6 +12,7 @@ Search for the row that looks like this and edit the variable to say either "Aut
 QT_BINDINGS = 'Auto'
 ```
 
+Also, make sure that you can load PySide and pysideuic and/or PyQt and SIP. If not, you need to make sure the ```EXTERNAL_SITE_PACKAGES_PATH``` points to a site-packages folderpath which contains these.
 
 
 ### Maya
